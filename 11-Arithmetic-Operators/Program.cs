@@ -1,0 +1,13 @@
+string greeting = "Hello, World!";
+Console.WriteLine(greeting);
+int messageLength = 13;
+Console.WriteLine(messageLength + 1);
+Console.WriteLine(messageLength + 100);
+Console.WriteLine(messageLength - 1000);
+Console.WriteLine(messageLength * 2);
+Console.WriteLine(messageLength / 2);
+Console.WriteLine(messageLength % 2);
+Console.WriteLine(messageLength % 3);
+Console.WriteLine(messageLength % 4);
+Console.WriteLine(messageLength % 5);
+Console.WriteLine(messageLength + 620820);
