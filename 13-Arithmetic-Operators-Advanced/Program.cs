@@ -1,0 +1,28 @@
+int a = 10;
+int b = 20;
+int c = 30;
+int d = 40;
+int e = 50;
+int f = 60;
+int g = 70;
+int h = 80;
+Console.WriteLine(a+b/c);
+Console.WriteLine(b-a+c);
+Console.WriteLine(c+a-b);
+Console.WriteLine(d - a * b);
+Console.WriteLine(e / a + b);
+Console.WriteLine(f * a - b);
+Console.WriteLine(g + a * b);
+Console.WriteLine(h - a / b);
+Console.WriteLine(a + b * c - d / e);
+Console.WriteLine(d + e * f - g / h);
+Console.WriteLine(a + b * c - d / e + f);
+Console.WriteLine(d + e * f - g / h + a);
+Console.WriteLine(a + b * c - d / e + f - g);
+Console.WriteLine(d + e * f - g / h + a - b);
+Console.WriteLine(a + b * c - d / e + f - g + h);
+
+decimal X = 10.5m;
+decimal Y = 20.5m;
+Console.WriteLine(X+Y);
+Console.WriteLine(Y-X);
